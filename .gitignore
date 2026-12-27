@@ -1,0 +1,23 @@
+/target
+crates/*/target/
+.vscode/
+.idea/
+.DS_Store
+
+# Claude state and config
+.claude/
+
+# Demo assets and runtime (not part of the distributed codebase)
+demo/
+.worktrees
+.nono
+diagnostics.json
+
+
+# Library tests
+bindings/python/.venv*
+bindings/node/node_modules*
+
+# Nix build artifacts
+/result
+/result-*
